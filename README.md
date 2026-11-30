@@ -15,6 +15,10 @@ Built almost entirely in conversation with other LLMs. Designed, argued over, te
 
 ---
 
+## Support development
+
+If the tokenizer is useful in your audio workflow, you can sponsor its open-source maintenance through [gptenv](https://github.com/sponsors/gptenv) or [Jeremy Carter](https://github.com/sponsors/defcron).
+
 ## 🤔 What It Is
 
 This project exists to give LLMs a kind of synthetic auditory perception, and ability to discuss it and the things they hear by reading provided/prompted token streams from the output of this program. It's not perfect. It doesn't need to be. It encodes audio as:
